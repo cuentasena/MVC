@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Mi Aplicación MVC</title>
+</head>
+<body>
+    <h1>Ejemplo de MVC en Spring Boot</h1>
+    <h2 th:text="${mensaje}"></h2>
+    <p>Bienvenido, <span th:text="${nombre}"></span>!</p>
+    
+    <hr>
+    <h3>Flujo MVC en esta aplicación:</h3>
+    <ul>
+        <li><strong>1. Usuario</strong> escribe: <code>http://localhost:8080/saludo</code></li>
+        <li><strong>2. Controlador</strong> (MiControlador.java) recibe la petición</li>
+        <li><strong>3. Modelo</strong> datos: mensaje = "¡Hola Mundo!"</li>
+        <li><strong>4. Vista</strong> (saludo.html) muestra los datos</li>
+        <li><strong>5. Respuesta HTML</strong> se envía al navegador</li>
+    </ul>
+</body>
+</html>
